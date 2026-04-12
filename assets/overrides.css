@@ -1,4 +1,4 @@
-/* Локальные дополнения к стилям gomafia.co (плейсхолдеры и сетки) */
+/* Локальные дополнения к стилям (плейсхолдеры и сетки) */
 
 .hero-video-placeholder {
   width: 100%;
@@ -235,7 +235,7 @@
   }
 }
 
-/* Виджеты Telegram: gomafia.css отключает pointer-events на iframe в .reviews-integration — возвращаем для постов */
+/* Виджеты Telegram: основные стили отключают pointer-events на iframe в .reviews-integration — возвращаем для постов */
 .reviews-telegram-widgets.reviews-integration iframe {
   pointer-events: auto;
   min-height: 0 !important;

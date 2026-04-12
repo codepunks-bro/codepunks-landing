@@ -11,6 +11,19 @@
     <link rel="icon" type="image/png" href="assets/imagejs.png" />
     <link rel="stylesheet" href="assets/styles.css" />
     <link rel="stylesheet" href="assets/overrides.css" />
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){
+            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=108508477', 'ym');
+
+        ym(108508477, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/108508477" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
   </head>
   <body>
     <header class="header">
@@ -25,7 +38,6 @@
         <nav>
           <ul class="nav-links">
             <li><a href="#about">О нас</a></li>
-            <!-- <li><a href="#services">Услуги</a></li> -->
             <li><a href="#plan">Путь до оффера</a></li>
             <li><a href="#benefits">Плюсы</a></li>
             <li><a href="#interviews">Собеседования</a></li>
@@ -62,14 +74,8 @@
         <div class="hero-badge">Senior Frontend · менторство до оффера</div>
         <h1 class="hero-title">Frontend <span>менторство</span></h1>
         <p class="hero-subtitle" style="text-align: center">
-          Помогая другим - мы растем сами
+          Это не курс в записи, а совместная работа с ментором до оффера
         </p>
-        <!-- <div class="hero-video">
-          <div class="hero-video-placeholder" aria-hidden="true"></div>
-        </div>
-        <p class="hero-video-hint">
-          Видео-приветствие (на оригинале — встроенный плеер)
-        </p> -->
         <a
           class="hero-telegram-button"
           href="https://t.me/codepunks_bro"
@@ -275,262 +281,109 @@
       </div>
     </section>
 
-    <!-- <section class="services" id="services">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Мои услуги</h2>
-          <p class="section-subtitle">
-            Выбери подходящее направление и уровень
-          </p>
-        </div>
-
-        <div class="service-group">
-          <h3 class="service-group-title">Golang</h3>
-          <div class="service-list">
-            <a
-              class="service-card"
-              href="#"
-              style="
-                border-color: #6366f1;
-                --card-glow: rgba(99, 102, 241, 0.25);
-                --dot-color: #6366f1;
-              "
-            >
-              <div class="service-card-body">
-                <div class="service-card-content">
-                  <div class="service-tags">
-                    <span
-                      class="service-tag"
-                      style="
-                        background: linear-gradient(135deg, #6366f1, #8b5cf6);
-                      "
-                      >Golang</span
-                    >
-                  </div>
-                  <h3 class="service-title">Оффер на Go: 300-450к ₽</h3>
-                  <p class="service-label">НЕ с нуля</p>
-                  <p class="service-intro">Это для тебя, если ты:</p>
-                  <ul class="service-audience">
-                    <li>
-                      Имеешь бекграунд в программировании, но еще не работал
-                    </li>
-                    <li>
-                      Уже работаешь, но хочешь перекатиться на более высокую
-                      зарплату
-                    </li>
-                    <li>
-                      Учишься в профильном вузе и понимаешь, что стажировка за
-                      60к — не для тебя
-                    </li>
-                  </ul>
-                </div>
-                <div class="service-card-actions">
-                  <span class="service-details-btn">Узнать подробнее</span>
-                </div>
-              </div>
-            </a>
-            <a
-              class="service-card"
-              href="#"
-              style="
-                border-color: #eab308;
-                --card-glow: rgba(234, 179, 8, 0.25);
-                --dot-color: #eab308;
-              "
-            >
-              <div class="service-card-body">
-                <div class="service-card-content">
-                  <div class="service-tags">
-                    <span
-                      class="service-tag"
-                      style="
-                        background: linear-gradient(135deg, #ca8a04, #eab308);
-                      "
-                      >С нуля</span
-                    >
-                  </div>
-                  <h3 class="service-title">Оффер на Go: 250-330к ₽</h3>
-                  <p class="service-label">С нуля</p>
-                  <p class="service-intro">Это для тебя, если ты:</p>
-                  <ul class="service-audience">
-                    <li>Что-то слышал про IT, но никогда не писал код</li>
-                    <li>
-                      Прошёл курс на Stepik и знаешь что такое переменная,
-                      функции
-                    </li>
-                    <li>
-                      Уже работаешь в IT, но никогда не трогал код и хочешь в
-                      разработку
-                    </li>
-                  </ul>
-                </div>
-                <div class="service-card-actions">
-                  <span class="service-details-btn">Узнать подробнее</span>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <div class="service-group">
-          <h3 class="service-group-title">Валютная удалёнка</h3>
-          <div class="service-list">
-            <a
-              class="service-card"
-              href="#"
-              style="
-                border-color: #22c55e;
-                --card-glow: rgba(34, 197, 94, 0.25);
-                --dot-color: #22c55e;
-              "
-            >
-              <div class="service-card-body">
-                <div class="service-card-content">
-                  <div class="service-tags">
-                    <span
-                      class="service-tag"
-                      style="
-                        background: linear-gradient(135deg, #16a34a, #22c55e);
-                      "
-                      >ВУ</span
-                    >
-                  </div>
-                  <h3 class="service-title">Оффер на ВУ: $6 000–8 000</h3>
-                  <p class="service-label">Валютная удалёнка</p>
-                  <p class="service-intro">Это для тебя, если ты:</p>
-                  <ul class="service-audience">
-                    <li>
-                      Уже работаешь разработчиком и хочешь найти сочный оффер в
-                      $$$
-                    </li>
-                    <li>
-                      Хочешь совмещать работу в РФ и ВУ, 2-4 работы на $10-20k в
-                      сумме
-                    </li>
-                    <li>
-                      Есть опыт в IT, но хочешь перекатиться в Golang на $ и
-                      удаленку по миру
-                    </li>
-                  </ul>
-                </div>
-                <div class="service-card-actions">
-                  <span class="service-details-btn">Узнать подробнее</span>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <div class="service-group">
-          <h3 class="service-group-title">Python</h3>
-          <div class="service-list">
-            <a
-              class="service-card"
-              href="#"
-              style="
-                border-color: #3b82f6;
-                --card-glow: rgba(59, 130, 246, 0.25);
-                --dot-color: #3b82f6;
-              "
-            >
-              <div class="service-card-body">
-                <div class="service-card-content">
-                  <div class="service-tags">
-                    <span
-                      class="service-tag"
-                      style="
-                        background: linear-gradient(135deg, #2563eb, #3b82f6);
-                      "
-                      >Frontend</span
-                    >
-                  </div>
-                  <h3 class="service-title">Оффер на Frontend: 200-350к ₽</h3>
-                  <p class="service-label">НЕ с нуля</p>
-                  <p class="service-intro">Это для тебя, если ты:</p>
-                  <ul class="service-audience">
-                    <li>
-                      Давно изучаешь Frontend, но всё никак не можешь найти
-                      работу
-                    </li>
-                    <li>
-                      Уже работаешь Frontend Dev, но хочешь получать 250-300к+ ₽
-                      чистыми
-                    </li>
-                    <li>
-                      Окончил курсы по типу Яндекс Практикум, но нужна помощь с
-                      трудоустройством
-                    </li>
-                  </ul>
-                </div>
-                <div class="service-card-actions">
-                  <span class="service-details-btn">Узнать подробнее</span>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section> -->
-
     <section class="plan" id="plan">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Как мы работаем</h2>
+          <h2 class="section-title">Путь участника до оффера</h2>
         </div>
         <div class="plan-steps">
           <div class="plan-step">
             <div class="step-number">1</div>
             <div class="step-content">
-              <h4>Знакомство</h4>
-              <p>Пишешь в телеграм, обсуждаем цели и мотивацию.</p>
+              <h4>Вводный звонок с ментором</h4>
+              <p>
+                Диагностируем твой уровень, цели, ограничения по времени и
+                фиксируем стартовую точку.
+              </p>
             </div>
           </div>
           <div class="plan-step">
             <div class="step-number">2</div>
             <div class="step-content">
-              <h4>Предоставление материалов</h4>
-              <p>Добавляем тебя в наши материалы и базу знаний.</p>
+              <h4>Технический mock interview</h4>
+              <p>
+                Проходишь тренировочное интервью в формате реальной технички и
+                получаешь скоркарту пробелов.
+              </p>
             </div>
           </div>
           <div class="plan-step">
             <div class="step-number">3</div>
             <div class="step-content">
-              <h4>Работа 1 на 1</h4>
+              <h4>Техническая подготовка по скоркарте</h4>
               <p>
-                Никакой автоматизации, только ручная работа и мок-собеседования.
+                Готовишь приоритетные темы и частые вопросы, которые реально
+                встречаются на интервью.
               </p>
             </div>
           </div>
           <div class="plan-step">
             <div class="step-number">4</div>
             <div class="step-content">
-              <h4>Составление резюме и легенды</h4>
+              <h4>Поведенческая подготовка</h4>
               <p>
-                Твое резюме составляется вручную и максимально проработанно.
+                Отрабатываешь ответы на soft-вопросы: о себе, сложных кейсах,
+                мотивации и принятии решений.
               </p>
             </div>
           </div>
           <div class="plan-step">
             <div class="step-number">5</div>
             <div class="step-content">
-              <h4>Выход на рынок</h4>
-              <p>Поднимаем резюме и начинаем искать офферы.</p>
+              <h4>Итерации над резюме</h4>
+              <p>
+                Дорабатываешь резюме до сильной финальной версии: конкретика,
+                достижения и защита каждой строчки.
+              </p>
             </div>
           </div>
           <div class="plan-step">
             <div class="step-number">6</div>
             <div class="step-content">
-              <h4>Получение оффера</h4>
-              <p>Целимся на топ-позиции в лучшие компании страны.</p>
+              <h4>Механика рынка</h4>
+              <p>
+                Разбираешь, как работают площадки и алгоритмы видимости, чтобы
+                отклики давали результат.
+              </p>
             </div>
           </div>
           <div class="plan-step">
             <div class="step-number">7</div>
             <div class="step-content">
-              <h4>Нетворкинг и помощь</h4>
+              <h4>Звонок с рекрутером</h4>
               <p>
-                Нетворкинг и поддержка не только во время собеседований, но и
-                после выхода на работу.
+                Получаешь независимую обратную связь по самопрезентации,
+                формулировкам и потенциальным красным флагам.
+              </p>
+            </div>
+          </div>
+          <div class="plan-step">
+            <div class="step-number">8</div>
+            <div class="step-content">
+              <h4>Активный выход на рынок</h4>
+              <p>
+                Системно откликаешься, обновляешь резюме, ведешь статусы и
+                вместе с ментором корректируешь стратегию.
+              </p>
+            </div>
+          </div>
+          <div class="plan-step">
+            <div class="step-number">9</div>
+            <div class="step-content">
+              <h4>Разбор каждого интервью</h4>
+              <p>
+                Фиксируешь вопросы, ошибки и инсайты после каждого собеса, чтобы
+                превращать опыт в улучшения.
+              </p>
+            </div>
+          </div>
+          <div class="plan-step">
+            <div class="step-number">10</div>
+            <div class="step-content">
+              <h4>Активности сообщества</h4>
+              <p>
+                Стримы реальных собеседований, live coding и моки с участниками
+                дают дополнительную практику и темп.
               </p>
             </div>
           </div>
@@ -541,121 +394,54 @@
     <section class="benefits" id="benefits">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Что ещё ты получаешь?</h2>
+          <h2 class="section-title">Что усиливает результат</h2>
         </div>
         <div class="benefits-grid">
           <div class="benefit-card">
-            <h4>Практика</h4>
-            <p>Мы сразу выходим на рынок, потому что каждая неделя важна.</p>
+            <h4>Совместная работа</h4>
+            <p>
+              Ментор направляет и ускоряет, но результат зависит от твоей
+              вовлеченности и дисциплины.
+            </p>
           </div>
           <div class="benefit-card">
-            <h4>Комьюнити</h4>
-            <p>Сильные разработчики среди выпускников и менторов.</p>
+            <h4>Скоркарта после mock interview</h4>
+            <p>
+              Получаешь четкий список тем для подготовки вместо хаотичного
+              изучения всего подряд.
+            </p>
           </div>
           <div class="benefit-card">
-            <h4>Точно знаем, сколько просить в команиях</h4>
-            <p>Поэтому вы точно будете в рынке.</p>
+            <h4>Резюме через итерации</h4>
+            <p>
+              Не шаблон, а рабочий документ: конкретные достижения, видимый
+              вклад и сильная самопрезентация.
+            </p>
           </div>
           <div class="benefit-card">
-            <h4>500+ записей собеседований</h4>
-            <p>Из 1500, которые мы прошли всего.</p>
+            <h4>Системный поиск работы</h4>
+            <p>
+              Регулярные отклики, контроль статусов и разбор причин отказов
+              вместо попыток "на удачу".
+            </p>
           </div>
           <div class="benefit-card">
-            <h4>Вопросы из прошлых собеседований</h4>
-            <p>Обновляются каждую неделю</p>
+            <h4>Разбор реальных интервью</h4>
+            <p>
+              Каждое собеседование превращается в данные: что подтянуть и как
+              улучшить следующий заход.
+            </p>
           </div>
           <div class="benefit-card">
-            <h4>Engilsh speaking club</h4>
-            <p>Проводим собеседования на английском языке.</p>
+            <h4>Практика в сообществе</h4>
+            <p>
+              Стримы, live coding и моки с другими участниками дают темп,
+              насмотренность и уверенность.
+            </p>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- <section class="interviews-section" id="interviews">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Мои собеседования</h2>
-          <p class="section-subtitle">
-            Записи на YouTube — можно смотреть прямо на сайте
-          </p>
-        </div>
-        <div class="screenings-grid">
-          <div class="screenings-video">
-            <iframe
-              src="https://www.youtube.com/embed/NgMvXSJvG00"
-              title="Моё собеседование на YouTube"
-              loading="lazy"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              allowfullscreen
-              referrerpolicy="strict-origin-when-cross-origin"
-            ></iframe>
-          </div>
-          <div class="screenings-video">
-            <iframe
-              src="https://www.youtube.com/embed/FzN4x1Oe6LA"
-              title="Моё собеседование на YouTube"
-              loading="lazy"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              allowfullscreen
-              referrerpolicy="strict-origin-when-cross-origin"
-            ></iframe>
-          </div>
-          <div class="screenings-video">
-            <iframe
-              src="https://www.youtube.com/embed/dzYGLdTotqo"
-              title="Моё собеседование на YouTube"
-              loading="lazy"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              allowfullscreen
-              referrerpolicy="strict-origin-when-cross-origin"
-            ></iframe>
-          </div>
-          <div class="screenings-video">
-            <iframe
-              src="https://www.youtube.com/embed/oiL3AD1it8c"
-              title="Моё собеседование на YouTube"
-              loading="lazy"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              allowfullscreen
-              referrerpolicy="strict-origin-when-cross-origin"
-            ></iframe>
-          </div>
-        </div>
-      </div>
-    </section> -->
 
     <section class="interviews-section" id="interviews">
       <div class="container">
@@ -1091,8 +877,8 @@
       <div class="container">
         <h2 class="cta-title">Готов начать?</h2>
         <p class="cta-subtitle">
-          Напиши мне в телеграм — обсудим твои цели и построим план. Это
-          бесплатно :)
+          Напиши в Telegram — обсудим твою точку А, составим план и начнем
+          системный путь до оффера.
         </p>
         <a
           class="cta-big-button"
